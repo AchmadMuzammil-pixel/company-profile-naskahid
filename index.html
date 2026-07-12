@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naskah.id - Media Pemberitaan Terpercaya</title>
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+    <!-- Tailwind + Flowbite -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#dc2626',
+                        primaryDark: '#b91c1c',
+                        secondary: '#1e40af',
+                        dark: '#1f2937',
+                        light: '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- ✅ Navbar -->
+    <nav class="bg-white border-b border-gray-200 fixed w-full z-50 top-0 left-0 shadow-md">
+        <div class="max-w-7xl flex flex-wrap items-center justify-between mx-auto p-4">
+            <a href="#home" class="flex items-center space-x-3 rtl:space-x-reverse">
+                <img src="assets/logo.png" class="h-10" alt="Naskah.id Logo" />
+                <span class="self-center text-2xl font-bold whitespace-nowrap text-primary">Naskah.id</span>
+            </a>
+            <button data-collapse-toggle="navbar-default" type="button"
+                class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200"
+                aria-controls="navbar-default" aria-expanded="false">
+                <span class="sr-only">Open main menu</span>
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 17 14" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M1 1h15M1 7h15M1 13h15" />
+                </svg>
+            </button>
+            <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+                <ul
+                    class="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:space-x-6 md:flex-row md:mt-0 md:border-0 md:bg-white">
+                    <li><a href="#home" class="nav-link block py-2 px-3 text-primary font-semibold active">Beranda</a>
+                    </li>
+                    <li><a href="#about" class="nav-link block py-2 px-3 text-gray-700 hover:text-primary">Tentang
+                            Kami</a></li>
+                    <li><a href="#services"
+                            class="nav-link block py-2 px-3 text-gray-700 hover:text-primary">Layanan</a></li>
+                    <li><a href="#news" class="nav-link block py-2 px-3 text-gray-700 hover:text-primary">Berita</a>
+                    </li>
+                    <li><a href="#portfolio"
+                            class="nav-link block py-2 px-3 text-gray-700 hover:text-primary">Portofolio</a></li>
+                    <li><a href="#team" class="nav-link block py-2 px-3 text-gray-700 hover:text-primary">Tim Kami</a>
+                    </li>
+                    <li><a href="#contact" class="nav-link block py-2 px-3 text-gray-700 hover:text-primary">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ✅ Hero Section dengan Background Image -->
+    <section id="home" class="pt-20">
+        <div class="relative bg-cover bg-center h-screen flex items-center justify-center text-center"
+            style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/Hero.png');">
+            <div class="relative z-10 max-w-4xl text-white px-4">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">Menyajikan Berita Terpercaya &
+                    Inspiratif</h1>
+                <p class="text-xl md:text-2xl mb-8 font-light">CV Naskah.id hadir sebagai media pemberitaan digital yang
+                    mengedepankan akurasi, kecepatan, dan etika jurnalistik.</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#news"
+                        class="btn-primary bg-primary text-white px-8 py-4 rounded-lg font-semibold hover:bg-primaryDark transition flex items-center justify-center gap-2">
+                        <i class="fas fa-newspaper"></i> Baca Berita
+                    </a>
+                    <a href="#contact"
+                        class="btn-primary bg-white text-primary px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition flex items-center justify-center gap-2">
+                        <i class="fas fa-envelope"></i> Hubungi Kami
+                    </a>
+                </div>
+            </div>
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2">
+                <a href="#about"
+                    class="animate-bounce inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/20 backdrop-blur-sm">
+                    <i class="fas fa-chevron-down text-white"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Tentang Kami -->
+    <section id="about" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-primary">Tentang Kami</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Mengenal lebih dekat visi, misi, dan nilai-nilai
+                    yang kami pegang dalam menyajikan informasi</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <img src="assets/about.png" alt="Tentang Kami" class="rounded-2xl shadow-xl">
+                    <div class="absolute -z-10 -bottom-6 -right-6 w-full h-full rounded-2xl bg-primary opacity-10">
+                    </div>
+                </div>
+                <div>
+                    <p class="mb-6 text-lg text-gray-700 leading-relaxed">CV Naskah.id adalah perusahaan media
+                        pemberitaan yang berfokus pada penyajian informasi aktual, terpercaya, dan sesuai kode etik
+                        jurnalistik.</p>
+                    <div class="bg-gray-50 p-6 rounded-2xl mb-6">
+                        <h3 class="text-xl font-semibold mb-3 text-primary flex items-center gap-2"><i
+                                class="fas fa-bullseye"></i> Visi</h3>
+                        <p class="text-gray-700">Menjadi media pemberitaan digital yang terpercaya, edukatif, dan
+                            inspiratif di Indonesia.</p>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl">
+                        <h3 class="text-xl font-semibold mb-3 text-primary flex items-center gap-2"><i
+                                class="fas fa-tasks"></i> Misi</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-primary mt-1"></i>
+                                <span>Menyampaikan berita secara cepat, akurat, dan berimbang.</span>
+                            </li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-primary mt-1"></i>
+                                <span>Mengedepankan etika jurnalistik.</span>
+                            </li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-primary mt-1"></i>
+                                <span>Memberikan edukasi melalui informasi yang bermanfaat.</span>
+                            </li>
+                            <li class="flex items-start gap-2"><i class="fas fa-check text-primary mt-1"></i>
+                                <span>Menjadi wadah kolaborasi bagi jurnalis muda.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Layanan -->
+    <section id="services" class="section-padding bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-primary">Layanan Kami</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Berbagai layanan profesional untuk memenuhi
+                    kebutuhan informasi dan media Anda</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="service-card bg-white p-8 rounded-2xl shadow-md hover:shadow-xl border-t-4 border-primary">
+                    <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-newspaper text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Pemberitaan Online</h3>
+                    <p class="text-gray-600">Publikasi berita terkini melalui portal digital kami dengan jangkauan luas
+                        dan akses mudah.</p>
+                </div>
+                <div class="service-card bg-white p-8 rounded-2xl shadow-md hover:shadow-xl border-t-4 border-primary">
+                    <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-file-alt text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Press Release</h3>
+                    <p class="text-gray-600">Jasa penulisan & publikasi press release profesional untuk
+                        perusahaan/organisasi.</p>
+                </div>
+                <div class="service-card bg-white p-8 rounded-2xl shadow-md hover:shadow-xl border-t-4 border-primary">
+                    <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fas fa-handshake text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Media Partner</h3>
+                    <p class="text-gray-600">Kerja sama liputan & publikasi event (seminar, konser, lomba, dll) dengan
+                        jangkauan luas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Berita -->
+    <section id="news" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-primary">Berita Terbaru</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Informasi terkini dan terpercaya dari berbagai
+                    bidang</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="news-card bg-white rounded-2xl overflow-hidden shadow-md">
+                    <div class="overflow-hidden">
+                        <img src="assets/Berita-1.webp" alt="Berita 1"
+                            class="w-full h-48 object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span><i class="far fa-calendar mr-1"></i> 23 Juni 2025</span>
+                            <span class="mx-2">•</span>
+                            <span><i class="far fa-clock mr-1"></i> 5 min read</span>
+                        </div>
+                        <h3 class="font-bold text-xl mb-3 hover:text-primary transition">Wapres Panen Tebu</h3>
+                        <p class="text-gray-600 mb-4">Kunjungan ke kawasan pertanian tebu terkait program swasembada
+                            pangan yang menjadi program utama pemerintahan Prabowo Subianto-Gibran.</p>
+                        <a href="https://www.naskah.id/nasional/43215406231/ke-banyuwangi-wapres-panen-tebu-dan-dialog-bersama-petani-dari-berbagai-wilayah-di-indonesia"
+                            class="text-primary font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+                            Baca Selengkapnya <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="news-card bg-white rounded-2xl overflow-hidden shadow-md">
+                    <div class="overflow-hidden">
+                        <img src="assets/Berita-2.webp" alt="Berita 2"
+                            class="w-full h-48 object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span><i class="far fa-calendar mr-1"></i> 27 Agustus 2025</span>
+                            <span class="mx-2">•</span>
+                            <span><i class="far fa-clock mr-1"></i> 4 min read</span>
+                        </div>
+                        <h3 class="font-bold text-xl mb-3 hover:text-primary transition">Produksi Tembaga Nasional</h3>
+                        <p class="text-gray-600 mb-4">Pada saat Tujuh Bukit Copper Project beroperasi, akan menjadi
+                            tambang tembaga terbesar ketiga di Indonesia. Dan berpotensi meningkatkan produksi tembaga
+                            di Indonesia pada kisaran 10-15 persen.</p>
+                        <a href="https://www.naskah.id/daerah/43215806351/produksi-tembaga-nasional-bakal-naik-pt-bsi-jadi-andalan"
+                            class="text-primary font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+                            Baca Selengkapnya <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="news-card bg-white rounded-2xl overflow-hidden shadow-md">
+                    <div class="overflow-hidden">
+                        <img src="assets/Berita-3.webp" alt="Berita 3"
+                            class="w-full h-48 object-cover transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <span><i class="far fa-calendar mr-1"></i> 23 Agustus 2025</span>
+                            <span class="mx-2">•</span>
+                            <span><i class="far fa-clock mr-1"></i> 7 min read</span>
+                        </div>
+                        <h3 class="font-bold text-xl mb-3 hover:text-primary transition">Semarak HUT ke-80 RI</h3>
+                        <p class="text-gray-600 mb-4">Suryono menjelaskan, semangat tersebut harus dihidupkan dalam
+                            setiap langkah pembangunan, termasuk di sektor perikanan yang menjadi identitas sekaligus
+                            penopang ekonomi masyarakat Indonesia.</p>
+                        <a href="https://www.naskah.id/daerah/43215811775/semarak-hut-ke-80-ri-di-dinas-perikanan-banyuwangi-penuh-kebersamaan-dan-semangat-kemerdekaan"
+                            class="text-primary font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+                            Baca Selengkapnya <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="https://www.naskah.id/"
+                    class="inline-flex items-center px-6 py-3 border border-primary text-primary rounded-lg font-semibold hover:bg-primary hover:text-white transition">
+                    Lihat Berita Lainnya <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Portofolio -->
+    <section id="portfolio" class="section-padding bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-primary">Portofolio</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Beberapa kolaborasi dan project yang telah kami
+                    kerjakan</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-md text-center border-t-4 border-primary transition-transform hover:-translate-y-2">
+                    <div class="w-20 h-20 mx-auto mb-6 bg-gray-100 rounded-full flex items-center justify-center p-4">
+                        <img src="assets/detik.jpg" class="max-h-12" alt="Partner 1">
+                    </div>
+                    <h3 class="font-semibold text-lg mb-3">Detik.com</h3>
+                    <p class="text-gray-600">Kerja sama liputan dengan Instansi Detik.com menghasilkan rangkaian berita
+                        berkualitas tinggi.</p>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-md text-center border-t-4 border-primary transition-transform hover:-translate-y-2">
+                    <div class="w-20 h-20 mx-auto mb-6 bg-gray-100 rounded-full flex items-center justify-center p-4">
+                        <img src="assets/kompas.png" class="max-h-12" alt="Partner 2">
+                    </div>
+                    <h3 class="font-semibold text-lg mb-3">Kompas</h3>
+                    <p class="text-gray-600">Kolaborasi media partner dengan Event Kompas sukses menjangkau audiens
+                        lebih
+                        luas.</p>
+                </div>
+                <div
+                    class="bg-white p-8 rounded-2xl shadow-md text-center border-t-4 border-primary transition-transform hover:-translate-y-2">
+                    <div class="w-20 h-20 mx-auto mb-6 bg-gray-100 rounded-full flex items-center justify-center p-4">
+                        <img src="assets/partner.png" class="max-h-12" alt="Partner 3">
+                    </div>
+                    <h3 class="font-semibold text-lg mb-3">Kominfo</h3>
+                    <p class="text-gray-600">Publikasi berita khusus bersama Organisasi Kominfo memberikan dampak
+                        positif bagi
+                        masyarakat.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Tim Kami -->
+    <section id="team" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-primary">Tim Kami</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Para profesional di bidang jurnalistik yang
+                    berdedikasi menyajikan informasi terpercaya</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                <div class="team-member bg-gray-50 p-6 rounded-2xl shadow-md">
+                    <div class="relative inline-block mb-4">
+                        <img src="assets/1.png" alt="Tim 1" class="rounded-full w-32 h-32 mx-auto object-cover">
+                        <div
+                            class="absolute bottom-0 right-0 w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold text-lg">Yusuf Febriyanto</h3>
+                    <p class="text-sm text-primary mb-2">Pimpinan Redaksi</p>
+                    <p class="text-xs text-gray-600">Memimpin tim redaksi dengan pengalaman 10 tahun di dunia
+                        jurnalistik.</p>
+                </div>
+                <div class="team-member bg-gray-50 p-6 rounded-2xl shadow-md">
+                    <div class="relative inline-block mb-4">
+                        <img src="assets/2.png" alt="Tim 2" class="rounded-full w-32 h-32 mx-auto object-cover">
+                        <div
+                            class="absolute bottom-0 right-0 w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold text-lg">M. Nurul Yakin</h3>
+                    <p class="text-sm text-primary mb-2">Redaktur Pelaksana</p>
+                    <p class="text-xs text-gray-600">Memastikan setiap berita memenuhi standar kualitas dan etika
+                        jurnalistik.</p>
+                </div>
+                <div class="team-member bg-gray-50 p-6 rounded-2xl shadow-md">
+                    <div class="relative inline-block mb-4">
+                        <img src="assets/3.png" alt="Tim 3" class="rounded-full w-32 h-32 mx-auto object-cover">
+                        <div
+                            class="absolute bottom-0 right-0 w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold text-lg">Fahmi Iza Arizki</h3>
+                    <p class="text-sm text-primary mb-2">Reporter</p>
+                    <p class="text-xs text-gray-600">Meliput berita langsung dari lapangan dengan ketajaman analisis.
+                    </p>
+                </div>
+                <div class="team-member bg-gray-50 p-6 rounded-2xl shadow-md">
+                    <div class="relative inline-block mb-4">
+                        <img src="assets/4.png" alt="Tim 4" class="rounded-full w-32 h-32 mx-auto object-cover">
+                        <div
+                            class="absolute bottom-0 right-0 w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                    <h3 class="font-semibold text-lg">Achmad Muzammil</h3>
+                    <p class="text-sm text-primary mb-2">Editor</p>
+                    <p class="text-xs text-gray-600">Menyunting naskah berita agar mudah dipahami dan informatif.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Kontak -->
+    <section id="contact" class="section-padding bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-primary">Kontak Kami</h2>
+                <div class="w-20 h-1 bg-primary mx-auto"></div>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Hubungi kami untuk informasi lebih lanjut atau
+                    kerja sama</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-10">
+                <form class="bg-white p-8 rounded-2xl shadow-md space-y-6">
+                    <h3 class="text-2xl font-semibold text-primary mb-2">Kirim Pesan</h3>
+                    <p class="text-gray-600 mb-6">Isi form berikut dan kami akan segera merespons pesan Anda</p>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap</label>
+                            <input type="text" id="name" placeholder="Nama Anda"
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Alamat Email</label>
+                            <input type="email" id="email" placeholder="email@contoh.com"
+                                class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subjek</label>
+                        <input type="text" id="subject" placeholder="Subjek pesan"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Pesan</label>
+                        <textarea id="message" placeholder="Tulis pesan Anda di sini..." rows="4"
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition"></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-primaryDark transition flex items-center justify-center gap-2">
+                        <i class="fas fa-paper-plane"></i> Kirim Pesan
+                    </button>
+                </form>
+                <div class="space-y-6">
+                    <div class="bg-white p-8 rounded-2xl shadow-md">
+                        <h3 class="text-2xl font-semibold text-primary mb-6">Informasi Kontak</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Alamat</h4>
+                                    <p class="text-gray-600">Jl. XXXX No. XX, Banyuwangi, Jawa Timur</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-envelope text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Email</h4>
+                                    <p class="text-gray-600">redaksi@naskah.id</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div
+                                    class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-phone-alt text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Telepon</h4>
+                                    <p class="text-gray-600">+62 8xxx-xxxx-xxxx</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl shadow-md">
+                        <iframe class="w-full h-64 rounded-lg"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31590.611357927445!2d114.3228684305469!3d-8.33552189999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd15a7c045dffff%3A0x3d9f32a5c2b4b7c0!2sBanyuwangi%2C%20Kec.%20Banyuwangi%2C%20Kabupaten%20Banyuwangi%2C%20Jawa%20Timur!5e0!3m2!1sid!2sid!4v1718205123456!5m2!1sid!2sid"
+                            style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse mb-6">
+                        <img src="assets/logo.png" class="h-10" alt="Naskah.id Logo" />
+                        <span class="self-center text-2xl font-bold whitespace-nowrap text-white">Naskah.id</span>
+                    </a>
+                    <p class="text-gray-400 mb-6">Menyajikan berita terpercaya dan inspiratif dengan mengedepankan
+                        akurasi, kecepatan, dan etika jurnalistik.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Tautan Cepat</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-white transition">Beranda</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition">Tentang Kami</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Layanan</a></li>
+                        <li><a href="#news" class="text-gray-400 hover:text-white transition">Berita</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Layanan</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Pemberitaan Online</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Press Release</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Media Partner</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Konsultasi Media</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Berlangganan</h3>
+                    <p class="text-gray-400 mb-4">Dapatkan update berita terbaru langsung ke email Anda</p>
+                    <form class="flex gap-2">
+                        <input type="email" placeholder="Email Anda"
+                            class="flex-grow bg-gray-700 border border-gray-600 rounded-lg px-4 py-2 text-white focus:outline-none focus:ring-2 focus:ring-primary">
+                        <button type="submit"
+                            class="bg-primary text-white px-4 py-2 rounded-lg hover:bg-primaryDark transition"><i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-10 pt-6 text-center text-gray-400">
+                <p>© 2025 CV Naskah.id. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Flowbite -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script>
+        // Highlight active nav link on scroll
+        window.addEventListener('scroll', function () {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            let current = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+
+                if (pageYOffset >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active', 'text-primary');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('active', 'text-primary');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
